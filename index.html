@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bloquera Gutiérrez Figueroa en Temixco, Morelos. Fabricación y venta de block, adoquín, adopasto y prefabricados directo de fábrica.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cement: #252b32;
+            --steel: #3d4652;
+            --brick: #c94f2d;
+            --sand: #f2eee5;
+            --amber: #f2b84b;
+            --green: #0f8b5f;
+        }
+
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f7f5ef;
+            color: #1e293b;
+        }
+
+        .font-industry { font-family: 'Barlow Condensed', sans-serif; }
+        .bg-cement { background-color: var(--cement); }
+        .text-brick { color: var(--brick); }
+        .bg-brick { background-color: var(--brick); }
+        .border-brick { border-color: var(--brick); }
+
+        .hero-photo {
+            background-image:
+                linear-gradient(90deg, rgba(20, 24, 29, .92) 0%, rgba(20, 24, 29, .82) 44%, rgba(20, 24, 29, .38) 100%),
+                url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1800&q=80');
+            background-position: center;
+            background-size: cover;
+        }
+
+        .block-pattern {
+            background-image:
+                linear-gradient(rgba(37, 43, 50, .05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(37, 43, 50, .05) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+
+        .product-image {
+            background-position: center;
+            background-size: cover;
+            min-height: 168px;
+        }
+
+        @media (max-width: 767px) {
+            .hero-photo {
+                background-image:
+                    linear-gradient(180deg, rgba(20, 24, 29, .94) 0%, rgba(20, 24, 29, .86) 56%, rgba(20, 24, 29, .62) 100%),
+                    url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&q=80');
+            }
+        }
+    </style>
+    <title>Bloquera Gutiérrez Figueroa | Block, Adoquín y Prefabricados en Temixco</title>
+</head>
+<body class="antialiased">
+    <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 lg:px-8">
+            <a href="#" class="flex items-center gap-3" aria-label="Inicio">
+                <span class="flex h-11 w-11 items-center justify-center bg-cement font-industry text-xl font-extrabold text-white">BGF</span>
+                <span class="leading-tight">
+                    <strong class="block font-industry text-xl font-extrabold tracking-wide text-slate-950 sm:text-2xl">Bloquera Gutiérrez Figueroa</strong>
+                    <span class="block text-[10px] font-bold uppercase tracking-[.14em] text-brick sm:text-[11px] sm:tracking-[.22em]">Fábrica de block y prefabricados</span>
+                </span>
+            </a>
+
+            <nav class="hidden items-center gap-7 text-sm font-bold text-slate-700 md:flex" aria-label="Navegación principal">
+                <a class="transition hover:text-brick" href="#productos">Productos</a>
+                <a class="transition hover:text-brick" href="#ventajas">Ventajas</a>
+                <a class="transition hover:text-brick" href="#proceso">Proceso</a>
+                <a class="transition hover:text-brick" href="#contacto">Contacto</a>
+            </nav>
+
+            <a href="https://wa.me/527772743880?text=Hola%2C%20quiero%20una%20cotizacion%20de%20material%20para%20obra." class="hidden items-center gap-2 bg-brick px-4 py-3 text-sm font-extrabold text-white shadow-sm transition hover:brightness-95 sm:inline-flex">
+                Cotizar ahora
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-photo min-h-[680px] text-white">
+            <div class="mx-auto grid min-h-[680px] max-w-7xl items-end px-5 pb-10 pt-20 md:grid-cols-[1.1fr_.9fr] md:items-center md:pb-0 lg:px-8">
+                <div class="max-w-3xl">
+                    <p class="mb-4 inline-flex border-l-4 border-[var(--amber)] bg-white/10 px-4 py-2 text-xs font-extrabold uppercase tracking-[.24em] text-amber-200 backdrop-blur">
+                        Directo de fábrica en Temixco, Morelos
+                    </p>
+                    <h1 class="font-industry text-5xl font-extrabold uppercase leading-[.92] tracking-wide md:text-7xl lg:text-8xl">
+                        Material fuerte para obras que no pueden fallar.
+                    </h1>
+                    <p class="mt-6 max-w-2xl text-base font-medium leading-8 text-slate-100 md:text-lg">
+                        Fabricación y suministro de block, adoquín, adopasto y prefabricados para constructoras, maestros de obra, ingenierías y proyectos particulares.
+                    </p>
+                    <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+                        <a href="https://wa.me/527772743880?text=Hola%2C%20quiero%20cotizar%20block%20o%20prefabricados%20para%20mi%20obra." class="inline-flex items-center justify-center bg-[var(--green)] px-6 py-4 text-sm font-extrabold text-white transition hover:brightness-95">
+                            WhatsApp: 777 274 3880
+                        </a>
+                        <a href="tel:5658261940" class="inline-flex items-center justify-center border border-white/40 bg-white/10 px-6 py-4 text-sm font-extrabold text-white backdrop-blur transition hover:bg-white hover:text-slate-950">
+                            Llamar: 56 5826 1940
+                        </a>
+                    </div>
+                </div>
+
+                <div class="mt-10 grid gap-3 md:ml-auto md:mt-0 md:w-full md:max-w-sm">
+                    <div class="border border-white/20 bg-white/[.12] p-5 backdrop-blur">
+                        <span class="font-industry text-4xl font-extrabold text-amber-200">01</span>
+                        <p class="mt-2 text-sm font-bold uppercase tracking-wider">Producción constante</p>
+                        <p class="mt-1 text-sm text-slate-200">Capacidad para surtir pedidos por volumen y entregas por etapa.</p>
+                    </div>
+                    <div class="border border-white/20 bg-white/[.12] p-5 backdrop-blur">
+                        <span class="font-industry text-4xl font-extrabold text-amber-200">02</span>
+                        <p class="mt-2 text-sm font-bold uppercase tracking-wider">Atencion a obra</p>
+                        <p class="mt-1 text-sm text-slate-200">Cotizaciones claras, ubicación de entrega y seguimiento directo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white">
+            <div class="mx-auto grid max-w-7xl grid-cols-2 border-x border-slate-200 md:grid-cols-4">
+                <div class="border-b border-r border-slate-200 p-5 md:border-b-0">
+                    <strong class="font-industry text-4xl text-slate-950">5+</strong>
+                    <span class="block text-xs font-bold uppercase tracking-widest text-slate-500">Líneas de producto</span>
+                </div>
+                <div class="border-b border-slate-200 p-5 md:border-b-0 md:border-r">
+                    <strong class="font-industry text-4xl text-slate-950">62585</strong>
+                    <span class="block text-xs font-bold uppercase tracking-widest text-slate-500">Centro de Temixco</span>
+                </div>
+                <div class="border-r border-slate-200 p-5">
+                    <strong class="font-industry text-4xl text-slate-950">24h</strong>
+                    <span class="block text-xs font-bold uppercase tracking-widest text-slate-500">Respuesta agil</span>
+                </div>
+                <div class="p-5">
+                    <strong class="font-industry text-4xl text-slate-950">100%</strong>
+                    <span class="block text-xs font-bold uppercase tracking-widest text-slate-500">Compra directa</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="productos" class="block-pattern py-20">
+            <div class="mx-auto max-w-7xl px-5 lg:px-8">
+                <div class="mb-10 flex flex-col justify-between gap-5 md:flex-row md:items-end">
+                    <div>
+                        <p class="text-xs font-extrabold uppercase tracking-[.24em] text-brick">Catálogo de producción</p>
+                        <h2 class="mt-3 font-industry text-4xl font-extrabold uppercase leading-none text-slate-950 md:text-6xl">Material para cada etapa de obra</h2>
+                    </div>
+                    <p class="max-w-md text-sm font-medium leading-7 text-slate-600">Una página final puede mostrar medidas, resistencias, fichas técnicas, inventario y precios por volumen. Este demo deja lista la estructura comercial.</p>
+                </div>
+
+                <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                    <article class="overflow-hidden border border-slate-200 bg-white shadow-sm">
+                        <div class="product-image" style="background-image:url('https://images.unsplash.com/photo-1777793919255-bf476007ea61?auto=format&fit=crop&w=900&q=80')"></div>
+                        <div class="p-6">
+                            <h3 class="font-industry text-3xl font-bold uppercase text-slate-950">Block pesado y ligero</h3>
+                            <p class="mt-3 text-sm leading-7 text-slate-600">Para muros de carga, bardas, divisiones y obra gris. Disponible para pedidos por pieza, tarima o volumen.</p>
+                        </div>
+                    </article>
+
+                    <article class="overflow-hidden border border-slate-200 bg-white shadow-sm">
+                        <div class="product-image" style="background-image:url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=80')"></div>
+                        <div class="p-6">
+                            <h3 class="font-industry text-3xl font-bold uppercase text-slate-950">Adoquín</h3>
+                            <p class="mt-3 text-sm leading-7 text-slate-600">Solución durable para cocheras, banquetas, patios, accesos y áreas de tránsito frecuente.</p>
+                        </div>
+                    </article>
+
+                    <article class="overflow-hidden border border-slate-200 bg-white shadow-sm">
+                        <div class="product-image" style="background-image:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80')"></div>
+                        <div class="p-6">
+                            <h3 class="font-industry text-3xl font-bold uppercase text-slate-950">Adopasto y color</h3>
+                            <p class="mt-3 text-sm leading-7 text-slate-600">Piezas para proyectos que requieren firmeza, drenaje, acabado visible o integración con áreas verdes.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="ventajas" class="bg-cement py-20 text-white">
+            <div class="mx-auto grid max-w-7xl gap-12 px-5 md:grid-cols-[.9fr_1.1fr] lg:px-8">
+                <div>
+                    <p class="text-xs font-extrabold uppercase tracking-[.24em] text-amber-300">Por qué elegirnos</p>
+                    <h2 class="mt-3 font-industry text-4xl font-extrabold uppercase leading-none md:text-6xl">Un proveedor local que entiende los tiempos de obra.</h2>
+                    <p class="mt-6 text-sm font-medium leading-7 text-slate-300">La propuesta digital debe transmitir confianza inmediata: disponibilidad, ubicación, teléfonos visibles, productos claros y una ruta rápida para cotizar.</p>
+                </div>
+
+                <div class="grid gap-4 sm:grid-cols-2">
+                    <div class="border border-white/10 bg-white/[.06] p-6">
+                        <span class="font-industry text-3xl font-extrabold text-amber-300">01</span>
+                        <h3 class="mt-4 font-bold uppercase tracking-wide">Precio directo</h3>
+                        <p class="mt-2 text-sm leading-7 text-slate-300">Sin intermediarios, con condiciones especiales para mayoreo y compras recurrentes.</p>
+                    </div>
+                    <div class="border border-white/10 bg-white/[.06] p-6">
+                        <span class="font-industry text-3xl font-extrabold text-amber-300">02</span>
+                        <h3 class="mt-4 font-bold uppercase tracking-wide">Surtido por proyecto</h3>
+                        <p class="mt-2 text-sm leading-7 text-slate-300">Atención para casas, bardas, fraccionamientos, naves, patios y obra pública.</p>
+                    </div>
+                    <div class="border border-white/10 bg-white/[.06] p-6">
+                        <span class="font-industry text-3xl font-extrabold text-amber-300">03</span>
+                        <h3 class="mt-4 font-bold uppercase tracking-wide">Ubicación estratégica</h3>
+                        <p class="mt-2 text-sm leading-7 text-slate-300">Planta en Temixco con cobertura para la región de Morelos.</p>
+                    </div>
+                    <div class="border border-white/10 bg-white/[.06] p-6">
+                        <span class="font-industry text-3xl font-extrabold text-amber-300">04</span>
+                        <h3 class="mt-4 font-bold uppercase tracking-wide">Cotización fácil</h3>
+                        <p class="mt-2 text-sm leading-7 text-slate-300">WhatsApp preparado para convertir visitas en solicitudes reales de material.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="proceso" class="bg-[var(--sand)] py-20">
+            <div class="mx-auto max-w-7xl px-5 lg:px-8">
+                <div class="mb-10 max-w-2xl">
+                    <p class="text-xs font-extrabold uppercase tracking-[.24em] text-brick">Proceso comercial</p>
+                    <h2 class="mt-3 font-industry text-4xl font-extrabold uppercase leading-none text-slate-950 md:text-6xl">De la llamada al suministro</h2>
+                </div>
+
+                <div class="grid gap-0 border border-slate-300 bg-white md:grid-cols-4">
+                    <div class="border-b border-slate-300 p-6 md:border-b-0 md:border-r">
+                        <span class="font-industry text-5xl font-extrabold text-brick">1</span>
+                        <h3 class="mt-4 font-bold uppercase tracking-wide">Solicitud</h3>
+                        <p class="mt-2 text-sm leading-7 text-slate-600">El cliente comparte tipo de material, cantidad estimada y ubicación.</p>
+                    </div>
+                    <div class="border-b border-slate-300 p-6 md:border-b-0 md:border-r">
+                        <span class="font-industry text-5xl font-extrabold text-brick">2</span>
+                        <h3 class="mt-4 font-bold uppercase tracking-wide">Cotización</h3>
+                        <p class="mt-2 text-sm leading-7 text-slate-600">Se responde con precio, disponibilidad y opciones de entrega.</p>
+                    </div>
+                    <div class="border-b border-slate-300 p-6 md:border-b-0 md:border-r">
+                        <span class="font-industry text-5xl font-extrabold text-brick">3</span>
+                        <h3 class="mt-4 font-bold uppercase tracking-wide">Programación</h3>
+                        <p class="mt-2 text-sm leading-7 text-slate-600">Se agenda recolección o envío conforme al avance de obra.</p>
+                    </div>
+                    <div class="p-6">
+                        <span class="font-industry text-5xl font-extrabold text-brick">4</span>
+                        <h3 class="mt-4 font-bold uppercase tracking-wide">Suministro</h3>
+                        <p class="mt-2 text-sm leading-7 text-slate-600">El material llega listo para integrarse al trabajo en campo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="bg-white py-20">
+            <div class="mx-auto grid max-w-7xl gap-10 px-5 md:grid-cols-[1fr_.9fr] lg:px-8">
+                <div>
+                    <p class="text-xs font-extrabold uppercase tracking-[.24em] text-brick">Contacto y ubicación</p>
+                    <h2 class="mt-3 font-industry text-4xl font-extrabold uppercase leading-none text-slate-950 md:text-6xl">Listos para cotizar tu siguiente carga.</h2>
+                    <p class="mt-6 max-w-2xl text-sm font-medium leading-7 text-slate-600">Av. Miguel Hidalgo, Centro, 62585 Temixco, Morelos. Servicio para Temixco y la región de Morelos.</p>
+
+                    <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+                        <a href="https://wa.me/527772743880?text=Hola%2C%20vengo%20de%20su%20pagina%20web%20y%20quiero%20cotizar%20material." class="inline-flex items-center justify-center bg-[var(--green)] px-6 py-4 text-sm font-extrabold text-white transition hover:brightness-95">
+                            Cotizar por WhatsApp
+                        </a>
+                        <a href="tel:5658261940" class="inline-flex items-center justify-center border border-slate-300 px-6 py-4 text-sm font-extrabold text-slate-950 transition hover:border-slate-950">
+                            Llamar a oficina
+                        </a>
+                    </div>
+                </div>
+
+                <aside class="border border-slate-200 bg-slate-50 p-6">
+                    <h3 class="font-industry text-3xl font-bold uppercase text-slate-950">Información rápida</h3>
+                    <dl class="mt-6 grid gap-5 text-sm">
+                        <div>
+                            <dt class="font-bold uppercase tracking-wide text-slate-500">WhatsApp</dt>
+                            <dd class="mt-1 text-lg font-extrabold text-slate-950">777 274 3880</dd>
+                        </div>
+                        <div>
+                            <dt class="font-bold uppercase tracking-wide text-slate-500">Oficina</dt>
+                            <dd class="mt-1 text-lg font-extrabold text-slate-950">56 5826 1940</dd>
+                        </div>
+                        <div>
+                            <dt class="font-bold uppercase tracking-wide text-slate-500">Productos</dt>
+                            <dd class="mt-1 leading-7 text-slate-700">Block pesado, block ligero, block hueco, block de color, adoquín, adopasto y prefabricados.</dd>
+                        </div>
+                    </dl>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-950 px-5 py-8 text-white">
+        <div class="mx-auto flex max-w-7xl flex-col justify-between gap-4 text-sm md:flex-row md:items-center lg:px-8">
+            <p class="font-bold">Bloquera Gutiérrez Figueroa</p>
+            <p class="text-slate-400">Demo web para licitación · Temixco, Morelos</p>
+        </div>
+    </footer>
+</body>
+</html>
